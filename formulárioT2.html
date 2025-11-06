@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+    <link rel="stylesheet" href="Estilo.css">
+</head>
+<body>
+    <div><center><div class="container">
+        <form action="teste.php" method="get">
+        <label for="nome">Nome: </label>
+        <input type="text" placeholder="Digite o nome" name='nome'>
+        </div>
+
+        <br/>
+
+        <div>
+            <label for="pais">Qual a área de seu problema: </label>
+            <select name="pais">
+               <option value="SF">Saúde física</option>
+            <option value="BR">Saúde Mental</option>
+           <option value="CD">Saúde Social</option>
+            </select>
+            </div>
+
+            <div class="container">
+                <form action="teste.php" method="get">
+                <label for="nome">Telefone:      </label>
+                <input type="text" placeholder="Digite seu número de telefone" name='número'>
+                </div>
+
+                <br/>
+
+                <div>
+                    <label for="pais">Qual seu sexo biológico: </label>
+                    <select name="pais">
+                       <option value="SF">Masculino</option>
+                    <option value="BR">Feminino</option>
+                    </select>
+                    </div>
+
+                    <br/>
+
+                    <a href="mailto:estevanbenvenuti5@gmail.com">Enviar e-mail</a>
+                    <input type="reset" value="Limpar" class='btn'>
+            </center>
+        </div>
+</body>
+</html>

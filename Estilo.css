@@ -1,0 +1,79 @@
+
+body {
+    background-color: #188db4;
+  }
+
+.Permanente img{
+    max-width: 100%;
+    height: auto;
+}
+
+.caixa {
+    background-color: #ddacac;
+    border: 2px solid #333;
+    padding: 20px;
+    width: 320px;
+    margin: 20px auto;
+    text-align: center;
+    border-radius: 10px;
+}
+
+
+.Nome {text-align: right; color: rgb(42, 67, 150);}
+
+p {
+    color: #111;              
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 5%;
+    padding: 10px;
+    width: 300px;
+
+}
+   
+
+input[type="text"]{
+    width: 300px
+}
+
+#customers td,
+#customers th {
+ border: 1px solid #a04d4d;
+ padding: 8px;
+}
+#customers {
+ font-family: Arial, Helvetica, sans-serif;
+ border-collapse: collapse;
+ width: 100%;
+}
+#customers thead {
+ padding-top: 12px;
+ padding-bottom: 12px;
+ text-align: left;
+ background-color: #1a4188;
+ color: rgb(247, 244, 244);
+}
+#customers tbody > tr:nth-child(even) {
+ background-color: #1169db;}
+ #customers tbody > tr:hover {
+    background-color: #994c4c;
+   }
+
+.h21{
+    color: blue;
+  }
+
+  .h22{
+    color: rgb(189, 26, 26);
+  }
+
+  .h23{
+    color: rgb(77, 90, 19);
+  }
